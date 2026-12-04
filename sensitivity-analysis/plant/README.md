@@ -10,6 +10,7 @@ The purpose of these experiments is to investigate how variations in production 
 
 This directory is intended to contain:
 
+- Model files used for the sensitivity experiments
 - Input data and modified parameter values
 - Optimization outputs
 - Supporting tables and visualizations
