@@ -25,7 +25,7 @@ The earlier phases of the reference paper, including prioritization and vaccinat
 
 The English technical report is provided as a PDF document in this folder.
 
-**File:** `vaccine-cold-chain-technical-report.pdf`
+**File:** `vaccine_cold_chain_technical_report.pdf.pdf`
 
 ## Reference
 
